@@ -17,7 +17,7 @@ export default function ConvergencePage() {
       {/* Header */}
       <header className="flex flex-col md:flex-row items-center justify-between px-4 py-4 gap-4 md:gap-0">
         <div className="flex items-center gap-3">
-          <Image src="/convergence-website/convergence-logo.png" alt="Convergence Logo" width={40} height={40} className="rounded" />
+          <Image src="/convergence-logo.png" alt="Convergence Logo" width={40} height={40} className="rounded" />
           <span className={`text-xl font-semibold ${isDarkMode ? "text-white" : "text-gray-900"}`}>Convergence</span>
         </div>
         <nav className="flex flex-wrap items-center gap-4 md:gap-6">
