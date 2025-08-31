@@ -67,7 +67,7 @@ export default function Masonry() {
                                 loading="lazy"
                                 style={{
                                     borderRadius: "0.5rem",
-                                    border: "0.1rem solid #FF8724",
+                                    border: "0.2rem solid #FF8724",
                                     width: "100%",
                                     display: "block",
                                 }}
@@ -78,7 +78,7 @@ export default function Masonry() {
                                 controls
                                 style={{
                                     borderRadius: "0.5rem",
-                                    border: "0.1rem solid #FEC768",
+                                    border: "0.2rem solid #FEC768",
                                     width: "100%",
                                     display: "block",
                                 }}
